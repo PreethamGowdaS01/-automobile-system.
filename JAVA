@@ -1,0 +1,47 @@
+public class Main
+{public static void main(String[] args){
+    driver pushpak=new driver();
+    mechanic preetam=new mechanic();
+}
+}
+abstract class automobile 
+{
+    abstract void start();
+    abstract void stop();
+    abstract void turnleft();
+    abstract void turnright();
+    
+}
+class car extends automobile
+{
+     void start(){System.out.println("car is starting");}
+     void stop(){System.out.println("car is stopping");}
+    void turnleft(){System.out.println("car turns left");}
+     void turnright(){System.out.println("car turns right");}
+     void checkengine(){System.out.println("car engine working");}
+     void checklights(){System.out.println("car lights working");}
+     void checkbreaks(){System.out.println("car breaks working");}
+     
+     
+}
+class driver
+{ driver()
+    {automobile ob=new car();
+    ob.start();
+    ob.stop();
+    ob.turnleft();
+    ob.turnright();}
+}
+class mechanic
+{
+    mechanic()
+    {car obj=new car();
+     obj.checkengine();
+     obj.checklights();
+     obj.checkbreaks();
+     obj.start();
+    obj.stop();
+    obj.turnleft();
+    obj.turnright();   
+    }
+}
